@@ -1,0 +1,6 @@
+system flat
+option quiet
+option map
+name C:\Users\Owner\Desktop\code\16bitos\bin\kernel.bin
+file C:\Users\Owner\Desktop\code\16bitos\obj\kernel.obj
+

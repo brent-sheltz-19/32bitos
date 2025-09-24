@@ -1,0 +1,76 @@
+Open Watcom Linker Version 2.0 beta May 16 2025 02:34:10 (32-bit)
+Copyright (c) 2002-2025 The Open Watcom Contributors. All Rights Reserved.
+Portions Copyright (c) 1985-2002 Sybase, Inc. All Rights Reserved.
+Created on:       25/05/16 19:02:01
+Warning! W1115: system block C:\Users\Owner\Desktop\code\16bitos\obj\kernel.obj: environment name WATCOM not found
+Warning! W1115: system block C:\Users\Owner\Desktop\code\16bitos\obj\kernel.obj: environment name WATCOM not found
+Warning! W1008: cannot open windows.lib : No such file or directory
+Executable Image: C:\Users\Owner\Desktop\code\16bitos\bin\kernel.bin
+creating a Windows 16-bit executable
+Error! E2028: _cstart_ is an undefined reference
+
+
+                        +------------+
+                        |   Groups   |
+                        +------------+
+
+Group                           Address              Size
+=====                           =======              ====
+
+DGROUP                          0002:0000            00000200
+
+
+
+                        +--------------+
+                        |   Segments   |
+                        +--------------+
+
+Segment                Class          Group          Address         Size
+=======                =====          =====          =======         ====
+
+_TEXT                  CODE           AUTO           0001:0000       000000b1
+CONST                  DATA           DGROUP         0002:0000       00000000
+CONST2                 DATA           DGROUP         0002:0000       00000000
+_DATA                  DATA           DGROUP         0002:0000       00000000
+_BSS                   BSS            DGROUP         0002:0000       00000200
+
+
+                        +----------------+
+                        |   Memory Map   |
+                        +----------------+
+
+* = unreferenced symbol
++ = symbol only referenced locally
+
+Address        Symbol
+=======        ======
+
+Module: C:\Users\Owner\Desktop\code\16bitos\obj\kernel.obj(C:\Users\Owner\Desktop\code\16bitos\main.c)
+0001:0000+     main
+0002:0000+     _stack
+Warning! W1023: no starting address found, using 0001:0000
+
+
+                        +--------------------+
+                        |   Libraries Used   |
+                        +--------------------+
+
+
+
+                        +----------------------+
+                        |   Imported Symbols   |
+                        +----------------------+
+
+Symbol                              Module
+======                              ======
+
+
+
+                        +-----------------------+
+                        |   Linker Statistics   |
+                        +-----------------------+
+
+Stack size:  2000 (8192.)
+Memory size:  02b1 (689.)
+Entry point address: 0001:0000
+Link time: 00:00.00

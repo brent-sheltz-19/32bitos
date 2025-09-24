@@ -1,0 +1,5 @@
+system flat
+option quiet
+option C:\Users\Owner\Desktop\code\16bitos\linker\map
+name C:\Users\Owner\Desktop\code\16bitos\bin\kernel.bin
+file C:\Users\Owner\Desktop\code\16bitos\obj\kernel.obj
